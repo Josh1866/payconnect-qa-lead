@@ -1,0 +1,12 @@
+{
+  "name": "payconnect-qa",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "perf": "k6 run performance/spike-test.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "playwright-bdd": "^1.0.0"
+  }
+}
